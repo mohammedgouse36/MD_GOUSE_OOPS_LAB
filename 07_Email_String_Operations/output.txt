@@ -1,0 +1,10 @@
+Enter email address: Length: 17
+Username: gouse
+Domain: bmsce.ac.in
+Belongs to BMSCE: true
+Lowercase: gouse@bmsce.ac.in
+Starts with 'gouse': true
+Ends with 'bmsce.ac.in': true
+Replace @ with [at]: gouse[at]bmsce.ac.in
+Contains '@': true
+Trimmed: 'gouse@bmsce.ac.in'

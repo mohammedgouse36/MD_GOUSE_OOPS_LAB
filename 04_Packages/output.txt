@@ -1,0 +1,2 @@
+Transaction processed: Rs.1500.0
+Transaction report generated successfully.

@@ -1,0 +1,7 @@
+Search by ID:
+ID: 102, Title: Python, Cost: Rs.550.0
+Search by Title:
+ID: 101, Title: Java, Cost: Rs.450.0
+Total books created: 3
+Costlier book:
+ID: 102, Title: Python, Cost: Rs.550.0

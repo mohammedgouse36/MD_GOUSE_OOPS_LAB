@@ -1,0 +1,6 @@
+Enter details of Student 1:
+Enter USN: Enter Name: Enter details of Student 2:
+Enter USN: Enter Name: 
+Student Details:
+USN: 1BM23CS001, Name: Asha
+USN: 1BM23CS002, Name: Rahul

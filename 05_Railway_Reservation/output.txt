@@ -1,0 +1,2 @@
+Enter seat number (1-100): Seat 45 reserved successfully.
+Reservation process completed.

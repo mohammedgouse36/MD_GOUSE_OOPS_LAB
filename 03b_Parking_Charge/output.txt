@@ -1,0 +1,2 @@
+Two Wheeler charge for 3 hours: Rs.30.0
+Four Wheeler charge for 3 hours: Rs.60.0

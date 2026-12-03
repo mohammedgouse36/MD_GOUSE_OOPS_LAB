@@ -1,0 +1,2 @@
+Solar panel converts sunlight into electricity.
+Wind turbine converts wind energy into electricity.
